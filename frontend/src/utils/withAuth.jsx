@@ -1,0 +1,25 @@
+const { useEffect } = require("react");
+const { useNavigate } = require("react-router-dom")
+
+const withAuth = (WrappedComponent)=>{
+    const AuthComponent = (props)=>{
+        const router = useNavigate();
+
+        const isAuthenticated = () =>{
+            if(localStorage.getItem("token")){
+                return true;
+            }
+            return false;
+            
+        }
+        useEffect(()=>{
+            if(!isAuthenticated()){
+                router("/auth")
+            }
+        },[])
+        return <WrappedComponent {...props}/>
+    }
+    return AuthComponent;
+}
+
+export default withAuth;
