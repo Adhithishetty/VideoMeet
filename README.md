@@ -1,3 +1,4 @@
+<img width="1825" height="862" alt="videomeet" src="https://github.com/user-attachments/assets/e943624c-052d-479d-95d3-d359806b2aa2" />
 # 🎥 VideoMeet – Full Stack Video Conferencing Platform
 
 A real-time video conferencing application inspired by Zoom and Google Meet, built using the MERN Stack, WebRTC, and Socket.io. VideoMeet enables users to create secure meeting rooms, communicate through HD video/audio, chat in real-time, and collaborate seamlessly from anywhere.
@@ -18,6 +19,8 @@ A real-time video conferencing application inspired by Zoom and Google Meet, bui
 - 📱 Responsive UI
 
 ---
+
+<img width="1825" height="862" alt="videomeet" src="https://github.com/user-attachments/assets/e943624c-052d-479d-95d3-d359806b2aa2" />
 
 ## 🛠️ Tech Stack
 
